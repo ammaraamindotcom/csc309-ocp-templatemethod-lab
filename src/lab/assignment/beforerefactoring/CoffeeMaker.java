@@ -44,5 +44,23 @@ public class CoffeeMaker {
         System.out.println("Top with milk foam");
     }
 
+    public void prepareAmericanoCoffee(){
+        boilWater();
+        brewEspresso();
+        addIngredientsForAmericano();
+        finalTouchForAmericano();
+        System.out.println(">>Serving coffee");
+    }
+
+    private void addIngredientsForAmericano(){
+        System.out.println("Add more hot water");
+    }
+
+    private void finalTouchForAmericano(){
+        System.out.println("Add sugar and cream");
+    }
+
+    
+
 
 }
